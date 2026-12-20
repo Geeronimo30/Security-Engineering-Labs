@@ -1,4 +1,4 @@
-# Incident Response & Digital Forensics Investigation
+# 07-Incident Response & Digital Forensics Investigation
 
 ## Scenario
 Investigated a suspected data breach and insider threat incident at **Giggly Goofo Game Studios** (discovered July 31, 2021 at 10:30 AM ET). Confidential game files were suspected of being exfiltrated from the corporate network. Operating in the **Analysis** and **Post-Incident Reporting** phases of the incident response lifecycle, I correlated network packet captures with an employee's disk image to reconstruct the attack timeline, identify compromised credentials, and uncover spyware persistence.
